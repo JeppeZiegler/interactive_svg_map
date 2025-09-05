@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Map</title>
+    <script type="text/javascript" src="interactiveMap.js"></script>
+    <link rel="icon" href="data:,">
+</head>
+
+<style>
+    circle {
+        cursor: pointer;
+    }
+
+    main {
+        display: grid;
+        max-width: 90vw;
+    }
+
+    #kort {
+        grid-area: 1 / 1;
+    }
+
+    #infotekst {
+        grid-area: 1 / 1;
+        background-color: lightyellow;
+        width: 300px;
+        height: auto;
+        justify-self: end;
+
+    }
+</style>
+
+<body>
+    <main>
+        <div id="kort">
+
+        </div>
+
+        <article id="infotekst">
+            <p id="tekst"></p>
+        </article>
+    </main>
+</body>
+
+</html>

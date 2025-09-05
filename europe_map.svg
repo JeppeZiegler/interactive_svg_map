@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 3146 2590">
+  <g id="map">
+    <image width="3146" height="2590" xlink:href="../map_europe.svg" style="pointer-events:none"/>
+  </g>
+  <g id="poi">
+    <circle id="london" cx="1082" cy="1510.5" r="60.8" fill="#008eff"/>
+    <circle id="sommerhus" cx="941.3" cy="2373.1" r="60.8" fill="#008eff"/>
+    <circle id="koebenhavn" cx="1605.1" cy="1252.1" r="60.8" fill="#008eff"/>
+  </g>
+</svg>
